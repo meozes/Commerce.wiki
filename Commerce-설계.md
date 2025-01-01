@@ -21,7 +21,8 @@
 # Mock API
 
 # ERD
-![image](https://github.com/user-attachments/assets/8deef85e-177f-489e-b347-184da01a84b3)
+<img width="1143" alt="image" src="https://github.com/user-attachments/assets/35ba63f6-7b45-4260-824c-b3b7b3311712" />
+
 * balance : 잔고 테이블. 유저 당 하나를 가진다.
 * balance_history : 잔고 이력 테이블. `transaction_type: USE, CHARGE`
 * product : 상품 테이블. 
