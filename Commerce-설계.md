@@ -18,6 +18,8 @@
 
 # [API Spec](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
 
+# Mock API
+
 # ERD
 ![image](https://github.com/user-attachments/assets/8deef85e-177f-489e-b347-184da01a84b3)
 * balance : 잔고 테이블. 유저 당 하나를 가진다.
