@@ -8,9 +8,9 @@
 
 # Flowchart
   
-<img src="https://github.com/user-attachments/assets/a13215af-24cd-4d35-9b5a-793125af09e1" width="300" height="500"/>
+<img src="https://github.com/user-attachments/assets/a13215af-24cd-4d35-9b5a-793125af09e1" width="350" height="500"/>
 <img src="https://github.com/user-attachments/assets/50420c62-f04e-4e4c-a09f-b9925d826f37" width="200" height="500"/>
-<img src="https://github.com/user-attachments/assets/6ef7aa0c-5624-444b-963e-e06c2ccbb1b7" width="250" height="900"/>
+<img src="https://github.com/user-attachments/assets/6ef7aa0c-5624-444b-963e-e06c2ccbb1b7" width="200" height="900"/>
 
 
 
