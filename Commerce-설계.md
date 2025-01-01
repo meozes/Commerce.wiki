@@ -1,4 +1,4 @@
-# [Milestone](https://www.notion.so/e-16b2f624cc2c800da06cdc410d59e7d0?pvs=4)
+# [Milestone](https://www.notion.so/e-16e2f624cc2c80d18623f2a08636ce41?pvs=4)
 
 # 요구사항 분석
 
