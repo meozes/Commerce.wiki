@@ -1,0 +1,33 @@
+# [Milestone](https://www.notion.so/e-16b2f624cc2c800da06cdc410d59e7d0?pvs=4)
+
+# 요구사항 분석
+
+
+# Sequence Diagram
+![image](https://github.com/user-attachments/assets/6840bdf2-6cf0-4d10-b4cf-0c05413332f1)
+
+# Flowchart
+  
+<img src="https://github.com/user-attachments/assets/a13215af-24cd-4d35-9b5a-793125af09e1" width="400" height="500"/>
+<img src="https://github.com/user-attachments/assets/50420c62-f04e-4e4c-a09f-b9925d826f37" width="200" height="500"/>
+<img src="https://github.com/user-attachments/assets/6ef7aa0c-5624-444b-963e-e06c2ccbb1b7" width="300" height="900"/>
+
+
+
+
+
+# [API Spec](https://www.notion.so/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
+
+# ERD
+![image](https://github.com/user-attachments/assets/8deef85e-177f-489e-b347-184da01a84b3)
+* balance : 잔고 테이블. 유저 당 하나를 가진다.
+* balance_history : 잔고 이력 테이블. `transaction_type: USE, CHARGE`
+* product : 상품 테이블. 
+* orders : 주문 테이블. `order_status: PENDING, COMPLETED, CANCELED`
+* order_items : 주문 아이템 테이블. 유저는 한번에 여러 상품을 주문할 수 있다. 
+* payments : 결제 테이블. `payments_status: PENDING, COMPLETED, FAILED`
+* coupon : 쿠폰 종류 테이블.
+* coupon_history : 쿠폰 발급 테이블. 발급 시점, 사용시점, 만료시점에 업데이트 된다. `coupon_status: NEW, USED, EXPIRED`
+* sales_statistics : 통계 테이블. 
+
+# Package Structure
