@@ -16,9 +16,8 @@
 
 
 
-# [API Spec](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
+# [API Spec & Mock API](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
 
-# Mock API
 
 # ERD
 <img width="1143" alt="image" src="https://github.com/user-attachments/assets/35ba63f6-7b45-4260-824c-b3b7b3311712" />
