@@ -64,3 +64,5 @@
     └── sales
 
 ```
+<img width="266" alt="image" src="https://github.com/user-attachments/assets/c034c135-3faa-4169-a08a-64501e422021" />
+
