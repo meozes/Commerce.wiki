@@ -7,14 +7,8 @@
 ![시퀀스 다이어그램 drawio (1)](https://github.com/user-attachments/assets/38a4bb92-ab4f-4c8f-b708-4b894c80dad8)
 
 # Flowchart
+![image](https://github.com/user-attachments/assets/015e70d3-e62f-4772-8e06-8f047e181254)
   
-<img src="https://github.com/user-attachments/assets/a13215af-24cd-4d35-9b5a-793125af09e1" width="350" height="500"/>
-<img src="https://github.com/user-attachments/assets/50420c62-f04e-4e4c-a09f-b9925d826f37" width="200" height="500"/>
-<img src="https://github.com/user-attachments/assets/6ef7aa0c-5624-444b-963e-e06c2ccbb1b7" width="200" height="900"/>
-
-
-
-
 
 # [API Spec & Mock API](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
 
