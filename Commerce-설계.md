@@ -27,3 +27,40 @@
 * sales_statistics : 통계 테이블. 
 
 # Package Structure
+```
+├── interfaces
+│   ├── common
+│   ├── balance
+│   │   ├── controller
+│   │   ├── request
+│   │   └── response
+│   ├── orders
+│   ├── product
+│   ├── payments
+│   ├── coupon
+│   └── sales
+│
+├── domain
+│   ├── balance
+│   │   ├── entity
+│   │   ├── exception
+│   │   ├── model
+│   │   ├── usecase
+│   │   └── repository
+│   ├── orders
+│   ├── product
+│   ├── payments
+│   ├── coupon
+│   └── sales
+│
+└── infrastructure
+    ├── config
+    ├── balance
+    │   └── balanceRepositoryImpl
+    ├── orders
+    ├── product
+    ├── payments
+    ├── coupon
+    └── sales
+
+```
