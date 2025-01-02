@@ -4,7 +4,7 @@
 
 
 # Sequence Diagram
-![image](https://github.com/user-attachments/assets/6840bdf2-6cf0-4d10-b4cf-0c05413332f1)
+![시퀀스 다이어그램 drawio (1)](https://github.com/user-attachments/assets/38a4bb92-ab4f-4c8f-b708-4b894c80dad8)
 
 # Flowchart
   
