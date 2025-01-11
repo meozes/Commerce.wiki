@@ -8,7 +8,7 @@
 
 
 # Flowchart
-![image](https://github.com/user-attachments/assets/015e70d3-e62f-4772-8e06-8f047e181254)
+![image](https://github.com/user-attachments/assets/2b9eaac7-0b57-48d5-a1aa-d74d593cda85)
   
 
 # [API Spec](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
