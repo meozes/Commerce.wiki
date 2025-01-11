@@ -10,7 +10,7 @@
 ![image](https://github.com/user-attachments/assets/015e70d3-e62f-4772-8e06-8f047e181254)
   
 
-# [API Spec & Mock API](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
+# [API Spec](https://dazzling-gorgonzola-d0f.notion.site/API-Spec-16b2f624cc2c8000a7c8e91dcdd30515?pvs=4)
 
 
 # ERD
@@ -64,5 +64,5 @@
     └── sales
 
 ```
-<img width="266" alt="image" src="https://github.com/user-attachments/assets/c034c135-3faa-4169-a08a-64501e422021" />
+
 
