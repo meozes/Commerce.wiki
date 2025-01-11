@@ -1,4 +1,4 @@
-# [Milestone](https://dazzling-gorgonzola-d0f.notion.site/e-16e2f624cc2c80d18623f2a08636ce41?pvs=4)
+# [Milestone](https://dazzling-gorgonzola-d0f.notion.site/1782f624cc2c801b9503ec6f5311da8e?v=1782f624cc2c81adbab0000c1ea485bb&pvs=4)
 
 # [요구사항 분석](https://dazzling-gorgonzola-d0f.notion.site/16e2f624cc2c8078ac1de6611084452d?pvs=4)
 
