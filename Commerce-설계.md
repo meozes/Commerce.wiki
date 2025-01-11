@@ -24,7 +24,7 @@
 * order_item : 주문 아이템 테이블. 유저는 한번에 여러 상품을 주문할 수 있다. 
 * payment : 결제 테이블. `payments_status: PENDING, COMPLETED, FAILED`
 * coupon : 쿠폰 종류 테이블.
-* issued_coupon : 쿠폰 발급 내역 테이블. 발급 시점, 사용 시점, 만료 시점에 업데이트 된다. `coupon_status: NEW, USED, EXPIRED` 
+* issued_coupon : 쿠폰 발급 내역 테이블. 발급 시점, 사용 시점, 만료 시점에 업데이트 된다. `coupon_status: NEW, USED, EXPIRED` 주문 하나 당 하나의 쿠폰 사용이 가능하다.
 
 # Package Structure
 ```
