@@ -34,43 +34,6 @@
    * `coupon_status: NEW, USED, EXPIRED` 
    * 주문 하나 당 하나의 쿠폰 사용이 가능하다.
 
-# Package Structure
-```
-├── interfaces
-│   ├── common
-│   ├── balance
-│   │   ├── controller
-│   │   ├── request
-│   │   └── response
-│   ├── orders
-│   ├── product
-│   ├── payments
-│   ├── coupon
-│   └── sales
-│
-├── domain
-│   ├── balance
-│   │   ├── entity
-│   │   ├── exception
-│   │   ├── model
-│   │   ├── usecase
-│   │   └── repository
-│   ├── orders
-│   ├── product
-│   ├── payments
-│   ├── coupon
-│   └── sales
-│
-└── infrastructure
-    ├── config
-    ├── balance
-    │   └── balanceRepositoryImpl
-    ├── orders
-    ├── product
-    ├── payments
-    ├── coupon
-    └── sales
 
-```
 
 
