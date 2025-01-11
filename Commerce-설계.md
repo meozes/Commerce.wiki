@@ -14,17 +14,17 @@
 
 
 # ERD
-<img width="1143" alt="image" src="https://github.com/user-attachments/assets/35ba63f6-7b45-4260-824c-b3b7b3311712" />
+<img width="1159" alt="image" src="https://github.com/user-attachments/assets/8db341eb-0189-4a19-8980-8c0375439dc7" />
 
 * balance : 잔고 테이블. 유저 당 하나를 가진다.
 * balance_history : 잔고 이력 테이블. `transaction_type: USE, CHARGE`
 * product : 상품 테이블. 
-* orders : 주문 테이블. `order_status: PENDING, COMPLETED, CANCELED`
-* order_items : 주문 아이템 테이블. 유저는 한번에 여러 상품을 주문할 수 있다. 
-* payments : 결제 테이블. `payments_status: PENDING, COMPLETED, FAILED`
+* stock : 재고 테이블.
+* order : 주문 테이블. `order_status: PENDING, COMPLETED, CANCELED`
+* order_item : 주문 아이템 테이블. 유저는 한번에 여러 상품을 주문할 수 있다. 
+* payment : 결제 테이블. `payments_status: PENDING, COMPLETED, FAILED`
 * coupon : 쿠폰 종류 테이블.
-* coupon_history : 쿠폰 발급 테이블. 발급 시점, 사용시점, 만료시점에 업데이트 된다. `coupon_status: NEW, USED, EXPIRED`
-* sales_statistics : 통계 테이블. 
+* issued_coupon : 쿠폰 발급 내역 테이블. 발급 시점, 사용 시점, 만료 시점에 업데이트 된다. `coupon_status: NEW, USED, EXPIRED` 
 
 # Package Structure
 ```
